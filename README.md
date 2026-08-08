@@ -1,3 +1,3 @@
 # swagat-repository
 <br>
-Author: Swagat Nepal
+Author: Swagat Nepal(MBM college)
